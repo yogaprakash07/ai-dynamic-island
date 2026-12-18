@@ -1,4 +1,4 @@
-    name: Build AI Dynamic Island APK
+name: Build AI Dynamic Island APK
 on:
   push:
     branches: [ main ]
